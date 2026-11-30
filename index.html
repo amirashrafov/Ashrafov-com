@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Официальный персональный сайт Амира Ашрафова. Проекты, социальные сети и контакты.">
+  <meta property="og:title" content="Amir Ashrafov — Personal Website">
+  <meta property="og:description" content="Личный сайт Амира Ашрафова. Проекты, медиа и контакты.">
+  <meta property="og:type" content="website">
+  <title>Amir Ashrafov — Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Ashrafov home">ASHRAFOV<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Главная</a>
+      <a href="#projects" data-i18n="navProjects">Проекты</a>
+      <a href="#socials" data-i18n="navSocials">Социальные сети</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang active" data-lang="ru">RU</button>
+        <button class="lang" data-lang="uz">UZ</button>
+        <button class="lang" data-lang="en">EN</button>
+      </div>
+      <a class="support-link" href="#donate" data-i18n="navDonate">Поддержать <span>↗</span></a>
+    </div>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-kicker"><span class="status-dot"></span><span data-i18n="kicker">ПЕРСОНАЛЬНЫЙ САЙТ</span></div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="hello">ПРИВЕТ, Я</p>
+        <h1>AMIR<br><span>ASHRAFOV</span><b>.</b></h1>
+        <div class="hero-bottom">
+          <p class="hero-description" data-i18n="intro">Создаю медиа, развиваю проекты и исследую мир автомобильных технологий.</p>
+          <a class="round-link" href="#projects" aria-label="Explore projects">↓</a>
+        </div>
+      </div>
+      <div class="hero-index">01 / 05</div>
+      <div class="hero-line"></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 — <span data-i18n="sectionLabel">НАПРАВЛЕНИЯ</span></p><h2 data-i18n="projectsTitle">Проекты<span>.</span></h2></div>
+        <p class="section-note" data-i18n="projectsNote">Идеи, которые становятся реальными проектами.</p>
+      </div>
+      <div class="project-grid">
+        <a class="project-card project-ev" href="https://instagram.com/ashrafov_ev" target="_blank" rel="noreferrer">
+          <div class="project-top"><span>01 / AUTOMOTIVE</span><span class="arrow">↗</span></div>
+          <div class="project-mark">EV<span>.</span></div>
+          <div class="project-info"><h3>@ashrafov_ev</h3><p data-i18n="evDesc">Электромобили и технологии будущего.</p></div>
+        </a>
+        <a class="project-card project-motors" href="https://instagram.com/ashrafov_motors" target="_blank" rel="noreferrer">
+          <div class="project-top"><span>02 / MARKETPLACE</span><span class="arrow">↗</span></div>
+          <div class="project-mark motors-mark">M<span>.</span></div>
+          <div class="project-info"><h3>@ashrafov_motors</h3><p data-i18n="motorsDesc">Покупка и продажа автомобилей.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section socials-section" id="socials">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — CONNECT</p><h2 data-i18n="socialTitle">Социальные сети<span>.</span></h2></div>
+        <p class="section-note" data-i18n="socialNote">Следите за обновлениями и новыми публикациями.</p>
+      </div>
+      <div class="social-list">
+        <a href="https://instagram.com/amir_ashrafov" target="_blank" rel="noreferrer"><span class="social-name">Instagram</span><span class="social-handle">@amir_ashrafov</span><span class="arrow">↗</span></a>
+        <a href="https://instagram.com/ashrafov_ev" target="_blank" rel="noreferrer"><span class="social-name">Instagram EV</span><span class="social-handle">@ashrafov_ev</span><span class="arrow">↗</span></a>
+        <a href="https://instagram.com/ashrafov_motors" target="_blank" rel="noreferrer"><span class="social-name">Instagram Motors</span><span class="social-handle">@ashrafov_motors</span><span class="arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 — SAY HELLO</p><h2 data-i18n="contactTitle">Контакты<span>.</span></h2></div>
+        <p class="section-note" data-i18n="contactNote">Для сотрудничества, предложений и деловых запросов.</p>
+      </div>
+      <div class="contact-panel">
+        <p data-i18n="contactPrompt">Есть идея или предложение?</p>
+        <span class="contact-placeholder" data-i18n="emailPlaceholder">Электронная почта будет добавлена</span>
+        <span class="contact-foot" data-i18n="contactFoot">Открыт к интересным проектам и сотрудничеству.</span>
+      </div>
+    </section>
+
+    <section class="section donate-section" id="donate">
+      <div class="donate-content">
+        <p class="eyebrow">04 — SUPPORT</p>
+        <h2 data-i18n="donateTitle">Поддержать<span>.</span></h2>
+        <p data-i18n="donateText">Если вам близко то, что я делаю, вы можете поддержать развитие проектов. Любая поддержка полностью добровольна и очень ценна.</p>
+        <div class="donate-note" data-i18n="donatePending">Платёжные ссылки будут добавлены после проверки доступности и настройки.</div>
+      </div>
+      <div class="donate-symbol">A<span>.</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#home">ASHRAFOV<span>.</span></a>
+    <span>© 2026 AMIR ASHRAFOV. ALL RIGHTS RESERVED.</span>
+    <a href="#home" class="back-top" data-i18n="backTop">НАВЕРХ ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
