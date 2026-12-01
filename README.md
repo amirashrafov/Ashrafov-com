@@ -1,23 +1,19 @@
 # ASHRAFOV.COM
 
-Static multilingual personal website for Amir Ashrafov.
+Статический сайт для `https://ashrafov.com`.
 
-## Included
-- Russian, Uzbek and English language switcher
-- Home, Projects, Socials, Contact and Support sections
-- Responsive dark layout with red accents
-- SEO description and Open Graph metadata
-- No build step or dependencies
+## Файлы
+- `index.html` — структура и контент
+- `styles.css` — оформление и адаптивная версия
+- `script.js` — мобильное меню, копирование USDT-адреса, год в футере
+- `favicon.svg` — иконка сайта
 
-## Preview locally
-Open `index.html` in a browser.
+## Ручная загрузка
+В GitHub открой репозиторий `amirashrafov/Ashrafov-com` и замени содержимое соответствующих файлов:
+`index.html`, `styles.css`, `script.js`. Добавь `favicon.svg` в корень репозитория.
+Не загружай ZIP вместо файлов: сначала распакуй архив на устройстве.
 
-## Publish with Cloudflare Pages
-1. Upload the contents of this folder to the root of the `Ashrafov-com` GitHub repository.
-2. In Cloudflare, open **Workers & Pages → Create → Pages → Connect to Git**.
-3. Select the `amirashrafov/Ashrafov-com` repository.
-4. Framework preset: **None**. Build command: leave empty. Build output directory: `/` (or `.` if the dashboard requires it).
-5. Deploy, then add `ashrafov.com` and `www.ashrafov.com` under the Pages project's Custom domains.
+После commit дождись завершения автоматического деплоя Cloudflare Workers и проверь `https://ashrafov.com`.
 
-## Before launch
-Replace the contact placeholder with a real public email address. Add only verified payment URLs and the correct USDT network/address. Do not publish private payment or account credentials.
+## Важно
+USDT-адрес отображается с явным указанием сети TRON / TRC20. Перед публикацией самостоятельно проверь адрес и внешние платёжные ссылки.
